@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Project exclude paths
+/shared/build/
+/shared/build/classes/kotlin/android/hostTest/
+/shared/build/classes/kotlin/android/main/
+/shared/build/classes/kotlin/desktop/main/
+/shared/build/classes/kotlin/desktop/test/
